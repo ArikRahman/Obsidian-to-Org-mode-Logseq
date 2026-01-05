@@ -1,11 +1,3 @@
-<file_path>
-obsidian_to_logseq_org/README.md
-</file_path>
-
-<edit_description>
-Create a README.md file for the obsidian_to_logseq_org project
-</edit_description>
-
 # Obsidian to Logseq Org Converter
 
 A Python script to convert an Obsidian Markdown vault into a Logseq Org graph using block-style Org mode.
